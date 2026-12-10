@@ -16,7 +16,7 @@
 
 > Repositório centralizado de materiais de estudo, eBooks, roadmaps e guias rápidos focados em gestão, tecnologia e desenvolvimento profissional.
 
-### 🚀 [https://shcaliani.github.io/eBooks/](https://shcaliani.github.io/eBooks/)
+### 🚀 Landing Page Interativa: [https://shcaliani.github.io/eBooks/](https://shcaliani.github.io/eBooks/)
 
 ---
 
