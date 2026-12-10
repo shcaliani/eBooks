@@ -29,7 +29,7 @@
 | **[Governança Ágil_](eBook%20-%20GOVERNANC%CC%A7A%20A%CC%81GIL.pdf)** | Road Map sobre Governança Ágil e Sistêmica |
 | **[Marketing Digital_](eBook%20-%20MKT%20DIGITAL%20CONCEITOS.pdf)** | Drops sobre marketing digital |
 | **[Entendendo NPS_](eBook%20-%20ENTENDENDO%20NPS.pdf)** | NPS, mais que uma pesquisa |
-| **[As 48 Leis do Poder - Mapa_](AS%2048%20LEIS%20DO%20PODER%20-%20Mapa.pdf)** | Mapa mental e resumo estratégico sobre poder e influência |
+| **[As 48 Leis do Poder - Mapa_](ebook%20-%20AS%2048%20LEIS%20DO%20PODER%20Mapa.pdf)** | Mapa mental e resumo estratégico sobre poder e influência |
 
 ## 🎯 Roadmap
 
