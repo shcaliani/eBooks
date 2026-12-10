@@ -30,6 +30,7 @@
 | **[Marketing Digital_](eBook%20-%20MKT%20DIGITAL%20CONCEITOS.pdf)** | Marketing | Aquisição e funil | Drops sobre marketing digital |
 | **[Entendendo NPS_](eBook%20-%20ENTENDENDO%20NPS.pdf)** | Métricas | Experiência do cliente | NPS, mais que uma pesquisa |
 | **[As 48 Leis do Poder - Mapa_](ebook%20-%20AS%2048%20LEIS%20DO%20PODER%20Mapa.pdf)** | Estratégia | Dinâmicas de poder | Mapa mental e resumo estratégico sobre poder e influência |
+| **[Psicologia Financeira - Mapa_](eBook%20-%20PSICOLOGIA%20FINANCEIRA%20Mapa.pdf)** | Finanças & Comportamento | Decisões e vieses financeiros | Mapa mental e síntese sobre comportamento e finanças |
 
 ## 🎯 Roadmap
 
