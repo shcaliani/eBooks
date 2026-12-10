@@ -7,7 +7,7 @@
 [![Licença](https://img.shields.io/badge/licence-CC--BY--4.0-blue.svg?style=flat-square)](https://github.com/shcaliani/eBooks)
 [![Tipos de Arquivo](https://img.shields.io/badge/file_types-pdf/md/sh-red.svg?style=flat-square)](https://github.com/shcaliani/eBooks)
 [![Acesso](https://img.shields.io/badge/study-free-yellow.svg?style=flat-square)](https://github.com/shcaliani/eBooks)
-[![Landing Page](https://img.shields.io/badge/site-eBook%20LAB%20Web-0f172a?style=flat-square&logo=GoogleChrome&logoColor=white)](https://shcaliani.github.io/eBooks/)
+[![Landing Page](https://img.shields.io/badge/🚀_EXPLORAR_WEB-shcaliani.github.io%2FeBooks-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shcaliani.github.io/eBooks/)
 [![LinkedIn](https://img.shields.io/badge/-Sergio.H%20.Caliani-forestgreen?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/sergiohcaliani/)](https://www.linkedin.com/in/sergiohcaliani/)
 
 </div>
@@ -16,7 +16,7 @@
 
 > Repositório centralizado de materiais de estudo, eBooks, roadmaps e guias rápidos focados em gestão, tecnologia e desenvolvimento profissional.
 
-🌐 **Landing Page:** [shcaliani.github.io/eBooks](https://shcaliani.github.io/eBooks/) · [eBooks](#-ebooks) · [Roadmap](#-roadmap) · [Technology](#-technology)
+> 🚀 **Landing Page interativa (busca, filtros e leitura rápida):** [https://shcaliani.github.io/eBooks/](https://shcaliani.github.io/eBooks/)
 
 ---
 
