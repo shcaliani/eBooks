@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eBook LAB — Materiais de Estudo, Gestão e Tecnologia</title>
+  <meta name="description" content="Repositório centralizado de materiais de estudo, eBooks, roadmaps e guias rápidos focados em gestão, tecnologia e desenvolvimento profissional." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-hover: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1e40af;
+      --accent-soft: #dbeafe;
+      --badge-bg: #f1f5f9;
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-hover: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+        --accent-soft: rgba(59, 130, 246, 0.15);
+        --badge-bg: #1e293b;
+        --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+
+    header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.75rem;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .header-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    .pill-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all 0.18s ease;
+    }
+
+    .pill-link:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2.25rem;
+      padding: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .filter-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      background: var(--surface-hover);
+      color: var(--text);
+    }
+
+    .filter-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .search-box {
+      flex: 1 1 240px;
+      max-width: 320px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent);
+    }
+
+    .section-block {
+      margin-bottom: 2.75rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.15rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .count-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--badge-bg);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.22rem 0.6rem;
+      border-radius: 6px;
+    }
+
+    .format {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      line-height: 1.35;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
+    }
+
+    .focus-line {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      padding-top: 0.6rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .focus-line strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      width: 100%;
+      padding: 0.55rem 0.9rem;
+      border-radius: 8px;
+      background: var(--surface-hover);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .card-link:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">📚 Acesso Gratuito · CC-BY-4.0</div>
+      <h1>eBook LAB</h1>
+      <p class="subtitle">
+        Repositório centralizado de materiais de estudo, eBooks, roadmaps e guias rápidos focados em gestão, tecnologia e desenvolvimento profissional.
+      </p>
+      <div class="header-links">
+        <a class="pill-link" href="https://github.com/shcaliani/eBooks" target="_blank" rel="noopener">Repositório no GitHub</a>
+        <a class="pill-link" href="https://www.linkedin.com/in/sergiohcaliani/" target="_blank" rel="noopener">LinkedIn · Sergio H. Caliani</a>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="filter-group" role="tablist" aria-label="Filtrar materiais por seção">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="ebooks">📖 eBooks</button>
+        <button class="filter-btn" data-filter="roadmap">🎯 Roadmap</button>
+        <button class="filter-btn" data-filter="technology">💻 Technology</button>
+      </div>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="Buscar por título, tema ou foco..." aria-label="Buscar materiais" />
+      </div>
+    </div>
+
+    <main id="catalog">
+      <!-- eBooks -->
+      <section class="section-block" data-section="ebooks">
+        <div class="section-header">
+          <h2>📖 eBooks</h2>
+          <span class="count-badge">8 materiais</span>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Filosofia</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>Compilado Estoico</h3>
+              <p>Pontos de vista baseados no estoicismo.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Resiliência e mentalidade</div>
+              <a class="card-link" href="eBook%20-%20Compilado%20ESTOICO.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Comunicação</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>Estamos ao Vivo</h3>
+              <p>Falando para o público no mundo presencial e digital.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Oratória e palco</div>
+              <a class="card-link" href="eBook%20-%20ESTAMOS%20AO%20VIVO.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Gestão &amp; IA</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>OKR e Governança na era da IA</h3>
+              <p>O que muda com a chegada da IA.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Estratégia e execução</div>
+              <a class="card-link" href="eBook%20-%20OKR_Governanca_Corporativa_na_Era_da_IA.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Agilidade</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>Governança Ágil</h3>
+              <p>Roadmap sobre governança ágil e sistêmica.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Estrutura e sistemas</div>
+              <a class="card-link" href="eBook%20-%20GOVERNANC%CC%A7A%20A%CC%81GIL.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Marketing</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>Marketing Digital</h3>
+              <p>Drops sobre marketing digital.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Aquisição e funil</div>
+              <a class="card-link" href="eBook%20-%20MKT%20DIGITAL%20CONCEITOS.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Métricas</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>Entendendo NPS</h3>
+              <p>NPS, mais que uma pesquisa.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Experiência do cliente</div>
+              <a class="card-link" href="eBook%20-%20ENTENDENDO%20NPS.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Estratégia</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>As 48 Leis do Poder - Mapa</h3>
+              <p>Mapa mental e resumo estratégico sobre poder e influência.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Dinâmicas de poder</div>
+              <a class="card-link" href="ebook%20-%20AS%2048%20LEIS%20DO%20PODER%20Mapa.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="ebooks">
+            <div>
+              <div class="card-top">
+                <span class="tag">Finanças &amp; Comportamento</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>Psicologia Financeira - Mapa</h3>
+              <p>Mapa mental e síntese sobre comportamento e finanças.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Decisões e vieses financeiros</div>
+              <a class="card-link" href="eBook%20-%20PSICOLOGIA%20FINANCEIRA%20Mapa.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Roadmap -->
+      <section class="section-block" data-section="roadmap">
+        <div class="section-header">
+          <h2>🎯 Roadmap</h2>
+          <span class="count-badge">1 material</span>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="roadmap">
+            <div>
+              <div class="card-top">
+                <span class="tag">Liderança</span>
+                <span class="format">PDF</span>
+              </div>
+              <h3>Rotas para Líderes</h3>
+              <p>Rotas de desenvolvimento para líderes.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Desenvolvimento de lideranças</div>
+              <a class="card-link" href="Rota%20para%20LIDERES.pdf" target="_blank" rel="noopener">Abrir material →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Technology -->
+      <section class="section-block" data-section="technology">
+        <div class="section-header">
+          <h2>💻 Technology</h2>
+          <span class="count-badge">2 materiais</span>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="technology">
+            <div>
+              <div class="card-top">
+                <span class="tag">Git</span>
+                <span class="format">GIST</span>
+              </div>
+              <h3>Comandos Git</h3>
+              <p>Comandos básicos de Git.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Controle de versão</div>
+              <a class="card-link" href="https://gist.github.com/shcaliani/d87f8017f1d9631bd88970ba4d4d5c26" target="_blank" rel="noopener">Acessar Gist →</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="technology">
+            <div>
+              <div class="card-top">
+                <span class="tag">Shell Script</span>
+                <span class="format">GIST</span>
+              </div>
+              <h3>Comandos Shell</h3>
+              <p>Comandos básicos de Shell Script.</p>
+            </div>
+            <div>
+              <div class="focus-line"><strong>Foco:</strong> Automação e terminal</div>
+              <a class="card-link" href="https://gist.github.com/shcaliani/9bbe2b118c785a72030b3b3a30f341dd" target="_blank" rel="noopener">Acessar Gist →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="empty-state" id="emptyState">
+        Nenhum material encontrado para os filtros atuais.
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        eBook LAB · Atualizado em 10/12/2026 · Licenciado sob
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY-4.0</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const searchInput = document.getElementById('searchInput');
+    const sections = document.querySelectorAll('.section-block');
+    const emptyState = document.getElementById('emptyState');
+
+    let currentFilter = 'all';
+
+    function updateCatalog() {
+      const term = searchInput.value.trim().toLowerCase();
+      let totalVisible = 0;
+
+      sections.forEach(section => {
+        const sectionName = section.dataset.section;
+        const cards = section.querySelectorAll('.card');
+        let sectionVisible = 0;
+
+        cards.forEach(card => {
+          const matchesCategory = currentFilter === 'all' || sectionName === currentFilter;
+          const matchesText = card.textContent.toLowerCase().includes(term);
+
+          if (matchesCategory && matchesText) {
+            card.style.display = 'flex';
+            sectionVisible++;
+            totalVisible++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        section.style.display = sectionVisible > 0 ? 'block' : 'none';
+      });
+
+      emptyState.style.display = totalVisible === 0 ? 'block' : 'none';
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentFilter = btn.dataset.filter;
+        updateCatalog();
+      });
+    });
+
+    searchInput.addEventListener('input', updateCatalog);
+  </script>
+</body>
+</html>
