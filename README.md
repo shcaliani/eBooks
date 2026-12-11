@@ -1,5 +1,5 @@
 <!--
-🪴 versão: 10-12-2026
+🪴 versão: 11-12-2026
 -->
 
 <div align="center">
@@ -30,7 +30,7 @@
 | **[Governança Ágil](eBook%20-%20GOVERNANC%CC%A7A%20A%CC%81GIL.pdf)** | Agilidade | Estrutura e sistemas | Roadmap sobre governança ágil e sistêmica |
 | **[Marketing Digital](eBook%20-%20MKT%20DIGITAL%20CONCEITOS.pdf)** | Marketing | Aquisição e funil | Drops sobre marketing digital |
 | **[Entendendo NPS](eBook%20-%20ENTENDENDO%20NPS.pdf)** | Métricas | Experiência do cliente | NPS, mais que uma pesquisa |
-| **[As 48 Leis do Poder - Mapa](ebook%20-%20AS%2048%20LEIS%20DO%20PODER%20Mapa.pdf)** | Estratégia | Dinâmicas de poder | Mapa mental e resumo estratégico sobre poder e influência |
+| **[As 48 Leis do Poder - Mapa](eBoo%20-%20AS%2048%20LEIS%20DO%20PODER%20Mapa.pdf)** | Estratégia | Dinâmicas de poder | Mapa mental e resumo estratégico sobre poder e influência |
 | **[Psicologia Financeira - Mapa](eBook%20-%20PSICOLOGIA%20FINANCEIRA%20Mapa.pdf)** | Finanças & Comportamento | Decisões e vieses financeiros | Mapa mental e síntese sobre comportamento e finanças |
 
 ## 🎯 Roadmap
@@ -48,4 +48,4 @@
 
 ---
 
-<sub>Atualizado em 10/12/2026 · Licenciado sob CC-BY-4.0</sub>
+<sub>Atualizado em 11/12/2026 · Licenciado sob CC-BY-4.0</sub>
